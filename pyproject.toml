@@ -1,0 +1,35 @@
+[project]
+name = "real-time-object-detection-system"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+  "joblib",
+  "numpy",
+  "pandas",
+  "pillow",
+  "scikit-learn",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+modeling = [
+  "opencv-python",
+  "torch",
+  "ultralytics",
+]
+
+[project.scripts]
+object-detection-pipeline = "object_detection.cli:main"
+object-detection-app = "object_detection_app.server:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+asyncio_default_fixture_loop_scope = "function"

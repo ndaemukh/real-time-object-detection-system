@@ -1,0 +1,95 @@
+{
+  "dataset": "Ultralytics sample images benchmark manifest",
+  "cases": [
+    {
+      "case_id": "bus-full",
+      "source_filename": "bus.jpg",
+      "focus_count": 4,
+      "focus_summary": "bus and three foreground pedestrians",
+      "scene_type": "street",
+      "focus_objects": [
+        { "label": "bus", "bbox": [58, 150, 530, 535] },
+        { "label": "pedestrian_left", "bbox": [0, 218, 146, 719] },
+        { "label": "pedestrian_center", "bbox": [111, 210, 284, 719] },
+        { "label": "pedestrian_right", "bbox": [422, 242, 539, 719] }
+      ]
+    },
+    {
+      "case_id": "bus-vehicle-focus",
+      "source_filename": "bus.jpg",
+      "focus_count": 1,
+      "focus_summary": "bus body only",
+      "scene_type": "street",
+      "focus_objects": [
+        { "label": "bus", "bbox": [58, 150, 530, 535] }
+      ]
+    },
+    {
+      "case_id": "bus-pedestrian-focus",
+      "source_filename": "bus.jpg",
+      "focus_count": 3,
+      "focus_summary": "foreground pedestrians only",
+      "scene_type": "street",
+      "focus_objects": [
+        { "label": "pedestrian_left", "bbox": [0, 218, 146, 719] },
+        { "label": "pedestrian_center", "bbox": [111, 210, 284, 719] },
+        { "label": "pedestrian_right", "bbox": [422, 242, 539, 719] }
+      ]
+    },
+    {
+      "case_id": "zidane-full",
+      "source_filename": "zidane.jpg",
+      "focus_count": 2,
+      "focus_summary": "two large foreground figures",
+      "scene_type": "sideline",
+      "focus_objects": [
+        { "label": "coach_left", "bbox": [134, 143, 786, 719] },
+        { "label": "coach_right", "bbox": [717, 110, 1278, 719] }
+      ]
+    },
+    {
+      "case_id": "zidane-left-subject",
+      "source_filename": "zidane.jpg",
+      "focus_count": 1,
+      "focus_summary": "left foreground figure",
+      "scene_type": "sideline",
+      "focus_objects": [
+        { "label": "coach_left", "bbox": [134, 143, 786, 719] }
+      ]
+    },
+    {
+      "case_id": "zidane-right-subject",
+      "source_filename": "zidane.jpg",
+      "focus_count": 1,
+      "focus_summary": "right foreground figure",
+      "scene_type": "sideline",
+      "focus_objects": [
+        { "label": "coach_right", "bbox": [717, 110, 1278, 719] }
+      ]
+    }
+  ],
+  "images": {
+    "bus.jpg": {
+      "focus_count": 4,
+      "focus_summary": "bus and foreground pedestrians",
+      "scene_type": "street",
+      "expected_detector_story": "A strong fallback should separate the bus mass from at least two pedestrian regions.",
+      "focus_objects": [
+        { "label": "bus", "bbox": [58, 150, 530, 535] },
+        { "label": "pedestrian_left", "bbox": [0, 218, 146, 719] },
+        { "label": "pedestrian_center", "bbox": [111, 210, 284, 719] },
+        { "label": "pedestrian_right", "bbox": [422, 242, 539, 719] }
+      ]
+    },
+    "zidane.jpg": {
+      "focus_count": 2,
+      "focus_summary": "two coaches in foreground",
+      "scene_type": "sideline",
+      "expected_detector_story": "A strong fallback should isolate the two large foreground figures while ignoring background crowd texture.",
+      "focus_objects": [
+        { "label": "coach_left", "bbox": [134, 143, 786, 719] },
+        { "label": "coach_right", "bbox": [717, 110, 1278, 719] }
+      ]
+    }
+  }
+}

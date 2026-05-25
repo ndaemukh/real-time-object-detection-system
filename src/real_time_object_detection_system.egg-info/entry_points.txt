@@ -1,0 +1,3 @@
+[console_scripts]
+object-detection-app = object_detection_app.server:main
+object-detection-pipeline = object_detection.cli:main

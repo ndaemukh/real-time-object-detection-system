@@ -1,0 +1,7 @@
+case_id,source_filename,scene_type,actual_count,prediction,total_proposals,count_error,count_shortfall,proposal_surplus,best_box_coverage_iou,coverage_iou,coverage_pass,semantic_focus_matches,semantic_label_match_rate,focus_labels,focus_summary,latency_ms,detector_mode
+bus-full,bus.jpg,street,4,3,4,1,1,0,0.3104,0.3104,False,0,0.0,"bus, pedestrian_left, pedestrian_center, pedestrian_right",bus and three foreground pedestrians,136.357,fallback_saliency_detector
+bus-vehicle-focus,bus.jpg,street,1,1,4,0,0,3,0.2099,0.2099,False,0,0.0,bus,bus body only,136.357,fallback_saliency_detector
+bus-pedestrian-focus,bus.jpg,street,3,2,4,1,1,1,0.3439,0.3439,False,0,0.0,"pedestrian_left, pedestrian_center, pedestrian_right",foreground pedestrians only,136.357,fallback_saliency_detector
+zidane-full,zidane.jpg,sideline,2,2,4,0,0,2,0.2519,0.2519,False,0,0.0,"coach_left, coach_right",two large foreground figures,84.255,fallback_saliency_detector
+zidane-left-subject,zidane.jpg,sideline,1,1,4,0,0,3,0.2399,0.2399,False,0,0.0,coach_left,left foreground figure,84.255,fallback_saliency_detector
+zidane-right-subject,zidane.jpg,sideline,1,1,4,0,0,3,0.2638,0.2638,False,0,0.0,coach_right,right foreground figure,84.255,fallback_saliency_detector

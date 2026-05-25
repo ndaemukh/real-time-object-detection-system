@@ -1,0 +1,8 @@
+{
+  "dataset": "Ultralytics sample images",
+  "files": [
+    "bus.jpg",
+    "zidane.jpg"
+  ],
+  "source": "https://ultralytics.com/images/"
+}

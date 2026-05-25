@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: real-time-object-detection-system
+Version: 0.1.0
+Requires-Python: >=3.10
+Requires-Dist: joblib
+Requires-Dist: numpy
+Requires-Dist: pandas
+Requires-Dist: pillow
+Requires-Dist: scikit-learn
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Provides-Extra: modeling
+Requires-Dist: opencv-python; extra == "modeling"
+Requires-Dist: torch; extra == "modeling"
+Requires-Dist: ultralytics; extra == "modeling"
